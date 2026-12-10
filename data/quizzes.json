@@ -1,0 +1,5 @@
+[
+ {"q":"Within how long must an arrested person be produced before a magistrate (excluding travel time)?","options":["12 hours","24 hours","72 hours","7 days"],"answer":1,"explanation":"Article 10 of the Constitution sets a 24-hour limit. Verify on the official portal.","law_ids":["CONST-10"]},
+ {"q":"Which agency took over from the FIA Cyber Crime Wing?","options":["PTA","NCCIA","NAB","FBR"],"answer":1,"explanation":"The 2025 PECA amendment created the NCCIA.","law_ids":["PECA-2025-NCCIA"]},
+ {"q":"If you are being blackmailed with photos, what should you do first?","options":["Pay to end it quickly","Delete all messages","Save evidence and report","Post about it publicly"],"answer":2,"explanation":"Keep screenshots, links and dates, then report to the platform and the NCCIA.","law_ids":["PECA-2016-21"]}
+]

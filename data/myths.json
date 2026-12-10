@@ -1,0 +1,4 @@
+[
+ {"id":"M1","myth":"Police can keep you in custody for as long as they like before a court sees you.","reality":"The Constitution requires an arrested person to be produced before a magistrate within 24 hours, excluding travel time.","law_ids":["CONST-10"],"verification_status":"needs_verification"},
+ {"id":"M2","myth":"Cybercrime can only be reported to the FIA.","reality":"Under the 2025 amendment, the NCCIA replaced the FIA Cyber Crime Wing. News reports say provincial police still handle many cases in practice.","law_ids":["PECA-2025-NCCIA"],"verification_status":"partially_verified"}
+]
